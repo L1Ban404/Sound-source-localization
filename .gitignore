@@ -1,0 +1,12 @@
+build/
+*.o
+*.obj
+*.elf
+*.bin
+*.map
+*.hex
+*.log
+.vscode/
+.cproject
+.project
+.settings/
